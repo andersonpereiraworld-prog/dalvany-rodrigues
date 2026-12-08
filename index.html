@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dalvany Rodrigues | Psicóloga em Tianguá-CE · CRP 11/15650</title>
+<meta name="description" content="Psicóloga clínica em Tianguá-CE. Terapia para crianças, adolescentes, adultos e idosos, com Gestalt-terapia. Presencial, online e domiciliar.">
+<meta name="theme-color" content="#fde7e3">
+<meta property="og:title" content="Dalvany Rodrigues | Psicóloga">
+<meta property="og:description" content="Psicoterapia para todos os públicos, presencial, online e domiciliar. Agende seu horário.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Psychologist",
+  "name": "Dalvany Rodrigues",
+  "description": "Psicóloga clínica, CRP 11/15650. Gestalt-terapia. Atendimento para crianças, adolescentes, adultos e idosos.",
+  "telephone": "+55 88 99940-5371",
+  "email": "dalvanyrl@hotmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Tianguá", "addressRegion": "CE", "addressCountry": "BR" },
+  "sameAs": ["https://instagram.com/dalvanyrodrigues.psicologa"]
+}
+</script>
+<style>
+:root{
+  /* cores do cartão de visita */
+  --paper:#fde7e3;    /* fundo do cartão */
+  --surface:#fff4f1;  /* cards e caixas sobre o fundo */
+  --blush:#fcdcd7;
+  --blush-2:#fbd0cb;
+  --alt:#fbd6d1;      /* seções intercaladas (tom das borboletas do fundo do cartão) */
+  --petal:#f6baba;    /* folha pêssego */
+  --salmon:#f59598;   /* folha salmão */
+  --rose:#f07e8a;     /* rosa da assinatura */
+  --rose-d:#e2687a;
+  --wine:#7b4d4b;     /* marrom do PSICÓLOGA e do tronco */
+  --ink:#5a3836;
+  --muted:#8c625f;
+  --line:rgba(123,77,75,.16);
+  --radius:22px;
+  --shadow:0 24px 60px -28px rgba(123,77,75,.35);
+  --serif:'Fraunces', Georgia, serif;
+  --sans:'Jost', system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:400;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.eyebrow{font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--wine);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);letter-spacing:-.015em;line-height:1.08}
+h2{font-size:clamp(34px,4.4vw,54px)}
+h2 em,h1 em{font-style:italic;font-weight:300;color:var(--rose-d)}
+.lead{font-size:18px;color:var(--muted);max-width:560px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:500;font-size:15.5px;letter-spacing:.01em;transition:transform .25s ease, box-shadow .25s ease, background .25s ease}
+.btn-primary{background:var(--wine);color:#fff;box-shadow:0 14px 30px -14px rgba(123,77,75,.7)}
+.btn-primary:hover{background:var(--ink);transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid rgba(123,77,75,.35);color:var(--wine)}
+.btn-ghost:hover{background:rgba(255,255,255,.5);transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:40;transition:background .3s ease, box-shadow .3s ease, padding .3s ease;padding:22px 0}
+.top.scrolled{padding:10px 0}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;background:rgba(255,244,241,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:999px;padding:8px 8px 8px 28px;box-shadow:0 14px 40px -22px rgba(123,77,75,.55);transition:background .3s ease, box-shadow .3s ease}
+.top.scrolled .wrap{background:rgba(255,244,241,.95);box-shadow:0 14px 40px -20px rgba(123,77,75,.45), 0 0 0 1px var(--line)}
+.brand{position:relative;display:block}
+.brand img{height:46px;width:auto;transition:height .3s ease, opacity .3s ease}
+.brand .on-hero{display:none}
+.top.scrolled .brand img{height:40px}
+.nav{display:flex;align-items:center;gap:4px;font-size:15px;color:var(--wine);position:relative}
+.nav a:not(.btn){position:relative;z-index:1;padding:9px 16px;border-radius:999px;transition:color .3s ease}
+.nav a:not(.btn):hover{color:var(--ink)}
+.nav .btn{margin-left:12px}
+/* pílula que desliza entre os itens do menu */
+.nav-pill{position:absolute;z-index:0;top:50%;left:0;width:0;height:38px;border-radius:999px;background:var(--blush-2);box-shadow:inset 0 0 0 1px rgba(240,126,138,.18);transform:translateY(-50%) scale(.85);opacity:0;pointer-events:none;transition:left .4s cubic-bezier(.3,.8,.2,1), width .4s cubic-bezier(.3,.8,.2,1), opacity .25s ease, transform .3s ease}
+.nav-pill.on{opacity:1;transform:translateY(-50%) scale(1)}
+.nav-pill.jump{transition:opacity .25s ease, transform .3s ease}
+.nav .btn{padding:12px 22px;font-size:14.5px}
+.menu-btn{display:none;width:44px;height:44px;border-radius:50%;align-items:center;justify-content:center;background:rgba(255,255,255,.6)}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:18px;height:1.5px;background:var(--wine);position:relative;transition:.3s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.menu-btn.x span{background:transparent}
+.menu-btn.x span::before{top:0;transform:rotate(45deg)}
+.menu-btn.x span::after{top:0;transform:rotate(-45deg)}
+.nav-extra{display:none}
+.mbar{display:none}
+
+/* hero */
+.hero{position:relative;min-height:max(660px,calc(100vw / 2.284));display:flex;align-items:center;background:#e9a6b0;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0;background:url(assets/hero.webp) right center/cover no-repeat;transform-origin:70% 40%;animation:heroIn 2.4s cubic-bezier(.2,.7,.2,1) both;will-change:transform}
+@keyframes heroIn{from{transform:scale(1.12);filter:saturate(.7) brightness(1.05)}to{transform:scale(1);filter:none}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(236,172,181,.6) 0%,rgba(236,172,181,.3) 38%,rgba(236,172,181,0) 52%)}
+.hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:60px}
+.hero-txt{max-width:520px}
+.hero .eyebrow{color:var(--ink);opacity:.8;letter-spacing:.24em}
+.hero h1{font-size:clamp(40px,4vw,60px);margin:20px 0 22px;color:var(--ink)}
+.hero h1 em{color:#fff;text-shadow:0 2px 24px rgba(123,77,75,.25)}
+.hero p{font-size:18px;color:var(--ink);opacity:.85;max-width:450px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero .btn-ghost{border-color:rgba(90,56,54,.4);color:var(--ink);background:rgba(255,244,241,.25)}
+.hero-fly{position:absolute;width:84px;left:43%;bottom:26%;z-index:2;filter:drop-shadow(0 12px 18px rgba(123,77,75,.25));animation:float 7s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(0,0) rotate(-6deg)}50%{transform:translate(14px,-18px) rotate(4deg)}}
+.hero-mobile{display:none}
+.hero-fly2{position:absolute;width:44px;left:52%;top:20%;z-index:2;opacity:.85;filter:drop-shadow(0 8px 12px rgba(123,77,75,.25))}
+@keyframes float2{0%,100%{transform:translate(0,0) rotate(14deg)}50%{transform:translate(-18px,14px) rotate(2deg)}}
+@keyframes flap{0%,100%{scale:1 1}50%{scale:.72 1}}
+.bfly{animation-name:float, flap;animation-duration:7s, 1.7s;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
+.hero-fly2.bfly{animation-name:float2, flap;animation-duration:9s, 1.4s}
+.portrait .fly.bfly{animation-name:flap;animation-duration:2.2s}
+.hero-txt{will-change:transform,opacity}
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;z-index:60;background:linear-gradient(90deg,var(--rose),var(--wine));transform-origin:0 50%;transform:scaleX(0)}
+.top{transition:background .3s ease, box-shadow .3s ease, padding .3s ease, transform .45s cubic-bezier(.2,.7,.2,1)}
+.top.hide{transform:translateY(-110%)}
+
+/* faixa */
+.strip{background:var(--wine);color:#fde7e3}
+.strip{overflow:hidden}
+.strip .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px 30px;padding:22px 0;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.strip.marquee .wrap{width:max-content;flex-wrap:nowrap;justify-content:flex-start;gap:0 56px;padding-right:56px;margin:0;animation:marquee 32s linear infinite}
+.strip.marquee:hover .wrap{animation-play-state:paused}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.strip span{white-space:nowrap}
+.strip span{display:flex;align-items:center;gap:12px}
+.strip span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--rose)}
+
+section{position:relative}
+.pad{padding:120px 0}
+
+/* sobre */
+.about .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:90px;align-items:center}
+.portrait{position:relative}
+.portrait .frame{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:700/830;background:var(--petal)}
+.portrait .frame img{width:100%;height:100%;object-fit:cover}
+.portrait .fly{position:absolute;width:110px;right:-34px;top:40px;transform:rotate(12deg);filter:drop-shadow(0 10px 16px rgba(123,77,75,.2))}
+.portrait .tag{position:absolute;left:-26px;bottom:44px;background:var(--surface);border-radius:16px;padding:16px 20px;box-shadow:var(--shadow);font-size:14px;line-height:1.35}
+.portrait .tag b{display:block;font-family:var(--serif);font-weight:500;font-size:20px;color:var(--wine)}
+.about h2{margin:18px 0 26px}
+.about p+p{margin-top:16px}
+.about p{color:var(--muted);font-size:17.5px}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}
+.creds div{border-top:1px solid var(--line);padding-top:14px;font-size:14.5px;color:var(--muted)}
+.creds b{display:block;font-family:var(--serif);font-weight:500;font-size:19px;color:var(--ink);margin-bottom:2px}
+
+/* públicos */
+.publics{background:var(--alt);overflow:hidden}
+.publics .head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:60px}
+.publics .head .lead{max-width:420px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:var(--surface);border-radius:var(--radius);padding:34px 28px 30px;transition:transform .35s ease, box-shadow .35s ease;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card .num{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--rose-d)}
+.card h3{font-size:28px;margin:46px 0 14px}
+.card ul{list-style:none;color:var(--muted);font-size:15px}
+.card li{padding:7px 0;border-top:1px solid var(--line)}
+.card::after{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;background:var(--blush-2);transition:transform .4s ease}
+.card:hover::after{transform:scale(1.3)}
+.card>*{position:relative;z-index:1}
+
+/* abordagem */
+.approach .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:90px;align-items:center}
+.approach p{color:var(--muted);font-size:17.5px}
+.approach p+p{margin-top:16px}
+.approach h2{margin:18px 0 26px}
+blockquote{position:relative;background:var(--wine);color:#fde7e3;border-radius:var(--radius);padding:56px 48px 46px;box-shadow:var(--shadow)}
+.approach blockquote p{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(26px,2.6vw,34px);line-height:1.3;color:#fff !important}
+blockquote cite{display:block;margin-top:26px;font-style:normal;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--petal)}
+blockquote .q{position:absolute;top:-28px;left:40px;font-family:var(--serif);font-size:120px;line-height:1;color:var(--rose)}
+blockquote img{position:absolute;width:86px;right:28px;bottom:-30px;transform:rotate(-10deg)}
+
+/* formas */
+.modes{background:var(--alt)}
+.modes .head{text-align:center;max-width:640px;margin:0 auto 60px}
+.modes .head h2{margin-top:16px}
+.modes .head .lead{margin:20px auto 0}
+.mode-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.mode{border:1px solid var(--line);background:rgba(255,244,241,.7);border-radius:var(--radius);padding:38px 32px;display:flex;flex-direction:column;gap:14px;transition:background .3s ease, transform .3s ease}
+.mode:hover{background:var(--surface);transform:translateY(-4px)}
+.mode .ic{width:54px;height:54px;border-radius:50%;background:var(--blush-2);display:grid;place-items:center;color:var(--wine)}
+.mode .ic svg{width:24px;height:24px}
+.mode h3{font-size:26px;margin-top:10px}
+.mode p{color:var(--muted);font-size:15.5px;flex:1}
+.mode button{align-self:flex-start;color:var(--rose-d);font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px}
+.mode button:hover{gap:12px}
+.mode button{transition:gap .25s ease}
+
+/* passos */
+.steps .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:90px}
+.steps h2{margin:18px 0 24px}
+.step-list{counter-reset:s;display:flex;flex-direction:column;position:relative}
+.step-line{position:absolute;left:-36px;top:0;bottom:0;width:2px;background:var(--line);border-radius:2px;overflow:hidden}
+.step-line i{position:absolute;inset:0;background:linear-gradient(180deg,var(--rose),var(--wine));transform-origin:top;transform:scaleY(0)}
+.step::before{transition:color .5s ease, transform .5s cubic-bezier(.2,.7,.2,1);display:inline-block;transform-origin:left center}
+.step:not(.active)::before{color:var(--petal);transform:scale(.85)}
+.step h3{transition:color .5s ease}
+.step:not(.active) h3{color:var(--muted)}
+.step{display:grid;grid-template-columns:78px 1fr;gap:20px;padding:30px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-style:italic;font-weight:300;font-size:46px;line-height:1;color:var(--rose)}
+.step h3{font-size:24px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:16px}
+
+/* faq */
+.faq{background:var(--alt)}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px}
+.faq h2{margin:18px 0 22px}
+details{background:var(--surface);border-radius:18px;margin-bottom:12px;transition:box-shadow .3s ease}
+details[open]{box-shadow:var(--shadow)}
+summary{list-style:none;cursor:pointer;padding:24px 28px;font-family:var(--serif);font-size:20px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);font-weight:300;font-size:28px;color:var(--rose-d);transition:transform .3s ease;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 28px 26px;color:var(--muted);font-size:16px}
+
+/* cta final */
+.final{padding:110px 0}
+.final .box{position:relative;background:var(--petal);border-radius:36px;padding:90px 60px;text-align:center;overflow:hidden}
+.final .box::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(255,255,255,.55),transparent 45%),radial-gradient(circle at 90% 90%,rgba(245,149,152,.4),transparent 50%)}
+.final .box>*{position:relative}
+.final h2{max-width:720px;margin:20px auto 22px}
+.final p{color:var(--wine);font-size:18px;max-width:520px;margin:0 auto 36px}
+.final .fly{width:100px;margin:0 auto 6px;animation:float 7s ease-in-out infinite}
+
+/* footer */
+footer{background:var(--ink);color:#f6dcd7;padding:70px 0 36px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:50px}
+footer img{height:56px;width:auto;margin-bottom:18px}
+footer h4{font-family:var(--sans);font-weight:500;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--petal);margin-bottom:16px}
+footer li{list-style:none;padding:4px 0}
+footer a:hover{color:#fff}
+footer .bottom{grid-column:1/-1;border-top:1px solid rgba(246,220,215,.15);padding-top:26px;margin-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:rgba(246,220,215,.6)}
+
+/* whatsapp flutuante */
+.wa{position:fixed;right:22px;bottom:22px;z-index:45;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.35);transition:transform .25s ease}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+/* movimento */
+.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .06em .14em 0;margin:0 -.06em -.14em 0}
+.split .w>span{display:inline-block;transform:translateY(105%) rotate(4deg);transform-origin:left bottom;transition:transform 1s cubic-bezier(.2,.75,.15,1)}
+.split.in .w>span{transform:none}
+.rv.split{opacity:1;transform:none}
+.portrait .frame{clip-path:inset(100% 0 0 0 round 24px);transition:clip-path 1.4s cubic-bezier(.7,0,.2,1)}
+.portrait .frame img{scale:1.18;transition:scale 2s cubic-bezier(.2,.7,.2,1)}
+.portrait.in .frame{clip-path:inset(0 0 0 0 round 24px)}
+.portrait.in .frame img{scale:1}
+.portrait .tag{transition:opacity .8s ease .9s, transform .8s cubic-bezier(.2,.7,.2,1) .9s}
+.portrait:not(.in) .tag{opacity:0;transform:translateY(20px)}
+.portrait.rv{opacity:1;transform:none}
+.card.rv{transform:translateY(46px) rotate(-2deg)}
+.card.rv.in{transform:none}
+.card.tilt{transition:transform .15s ease-out, box-shadow .35s ease}
+.mode .ic{transition:transform .7s cubic-bezier(.3,1.6,.5,1) .25s}
+.mode.rv:not(.in) .ic{transform:scale(0) rotate(-90deg)}
+blockquote .q{transition:transform 1.1s cubic-bezier(.3,1.5,.5,1) .3s, opacity .6s ease .3s}
+blockquote.rv:not(.in) .q{transform:translateY(30px) rotate(-30deg);opacity:0}
+.final .box{will-change:transform}
+details .ans{overflow:hidden}
+
+/* borboletas */
+section>.wrap,footer>.wrap{position:relative;z-index:1}
+.decor{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.final .box>.decor{position:absolute}
+.hero .decor{z-index:2}
+footer{position:relative}
+.decor img{position:absolute;height:auto}
+.decor .bfly{filter:drop-shadow(0 8px 12px rgba(123,77,75,.18))}
+.decor:not(.play) img{animation-play-state:paused}
+@media (max-width:820px){.decor .desk{display:none}.decor img{zoom:.75}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(36px);transition:opacity 1s ease, transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+.hero .rv{transition-duration:1.1s}
+
+/* ===== agenda (modal) ===== */
+.agenda{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.agenda.open{display:flex}
+.agenda .shade{position:absolute;inset:0;background:rgba(90,56,54,.45);backdrop-filter:blur(6px);animation:fade .3s ease}
+.panel{position:relative;width:min(560px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--surface);border-radius:28px;box-shadow:0 40px 90px -30px rgba(90,56,54,.6);animation:pop .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes fade{from{opacity:0}}
+@keyframes sheet{from{transform:translateY(100%)}}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.97)}}
+.panel header{display:flex;align-items:center;gap:14px;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.panel header img{width:42px}
+.panel header div{flex:1}
+.panel header h3{font-size:22px}
+.panel header small{color:var(--muted);font-size:13.5px}
+.x{width:38px;height:38px;border-radius:50%;background:var(--blush);display:grid;place-items:center;font-size:20px;color:var(--wine);flex:none}
+.prog{display:flex;gap:6px;padding:16px 28px 0}
+.prog i{flex:1;height:3px;border-radius:3px;background:var(--blush-2);transition:background .3s}
+.prog i.on{background:var(--rose)}
+.pbody{padding:22px 28px 28px}
+.pbody h4{font-family:var(--serif);font-weight:400;font-size:21px;margin-bottom:16px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:16px;text-align:left;border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;transition:border-color .2s, background .2s}
+.opt:hover{border-color:var(--rose);background:var(--surface)}
+.opt .ic{width:44px;height:44px;border-radius:50%;background:var(--blush);display:grid;place-items:center;color:var(--wine);flex:none}
+.opt .ic svg{width:20px;height:20px}
+.opt b{display:block;font-weight:500;font-size:16px}
+.opt span{font-size:13.5px;color:var(--muted)}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.day{flex:none;width:72px;border:1.5px solid var(--line);border-radius:16px;padding:12px 0;text-align:center;transition:.2s}
+.day small{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.day b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.2}
+.day em{font-style:normal;font-size:12px;color:var(--muted)}
+.day:hover{border-color:var(--rose)}
+.day.sel{background:var(--wine);border-color:var(--wine);color:#fff}
+.day.sel small,.day.sel em{color:var(--petal)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.slot{border:1.5px solid var(--line);border-radius:12px;padding:12px 0;font-weight:500;transition:.2s}
+.slot:hover:not(:disabled){border-color:var(--rose)}
+.slot.sel{background:var(--rose);border-color:var(--rose);color:#fff}
+.slot:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.hint{font-size:13.5px;color:var(--muted);margin-top:14px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13.5px;color:var(--muted);margin-bottom:6px}
+.field input{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;font:inherit;font-size:16px;background:var(--surface);color:var(--ink);outline:none;transition:border-color .2s}
+.field input:focus{border-color:var(--rose)}
+.toggle{display:flex;gap:8px}
+.toggle button{flex:1;border:1.5px solid var(--line);border-radius:12px;padding:12px;transition:.2s}
+.toggle button.sel{background:var(--wine);color:#fff;border-color:var(--wine)}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--muted);margin-top:6px}
+.check input{margin-top:3px;accent-color:var(--wine)}
+.summary{background:var(--blush);border-radius:18px;padding:20px 22px;margin-bottom:18px}
+.summary div{display:flex;justify-content:space-between;gap:16px;padding:7px 0;font-size:15px;border-bottom:1px solid var(--line)}
+.summary div:last-child{border:0}
+.summary span{color:var(--muted)}
+.summary b{font-weight:500;text-align:right}
+.pfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 28px 28px}
+.pfoot .back{color:var(--muted);font-size:15px}
+.pfoot .back[hidden]{display:block;visibility:hidden}
+.pfoot .btn{padding:14px 26px}
+.pfoot .btn:disabled{opacity:.4;pointer-events:none}
+.done{text-align:center;padding:10px 0 4px}
+.done img{width:90px;margin:0 auto 14px;animation:float 6s ease-in-out infinite}
+.done h4{font-size:26px}
+.done p{color:var(--muted);font-size:15.5px;max-width:380px;margin:0 auto}
+
+/* responsivo */
+@media (max-width:1020px){
+  .cards{grid-template-columns:1fr 1fr}
+  .about .wrap,.approach .wrap,.steps .wrap,.faq .wrap{grid-template-columns:1fr;gap:56px}
+  .portrait{max-width:440px}
+  .mode-grid{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr 1fr}
+  footer .wrap>div:first-child{grid-column:1/-1}
+}
+@media (max-width:820px){
+  .nav{position:fixed;inset:0;flex-direction:column;justify-content:center;gap:28px;font-size:22px;font-family:var(--serif);background:var(--paper);transform:translateY(-100%);transition:transform .45s cubic-bezier(.7,0,.2,1)}
+  .nav.open{transform:none}
+  .nav{visibility:hidden;transition:transform .45s cubic-bezier(.7,0,.2,1), visibility 0s .45s}
+  .nav.open{visibility:visible;transition:transform .45s cubic-bezier(.7,0,.2,1)}
+  .nav .btn{font-family:var(--sans);font-size:16px;margin-left:0}
+  .nav-pill{display:none}
+  .menu-btn{display:flex;position:relative;z-index:2;background:var(--blush)}
+  /* menu em tela cheia */
+  .nav>a,.nav>.btn{opacity:0;transform:translateY(18px);transition:opacity .4s ease, transform .5s cubic-bezier(.2,.7,.2,1)}
+  .nav.open>a,.nav.open>.btn{opacity:1;transform:none}
+  .nav.open>a:nth-of-type(1){transition-delay:.12s}.nav.open>a:nth-of-type(2){transition-delay:.18s}
+  .nav.open>a:nth-of-type(3){transition-delay:.24s}.nav.open>a:nth-of-type(4){transition-delay:.3s}
+  .nav.open>.btn{transition-delay:.38s}
+  .nav>a:not(.btn){padding:6px 16px}
+  .nav-extra{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:22px;font-family:var(--sans);font-size:14px;color:var(--muted);opacity:0;transition:opacity .5s ease .45s}
+  .nav.open .nav-extra{opacity:1}
+  .nav-extra img{width:34px;margin-bottom:8px}
+  .nav-extra a{color:var(--wine)}
+  .nav-extra small{margin-top:6px;letter-spacing:.2em;font-size:11px}
+  /* botões do topo do mesmo tamanho */
+  .hero .ctas{flex-direction:column;align-items:stretch;gap:10px}
+  .hero .ctas .btn{justify-content:center;padding:17px 24px}
+  /* barra fixa no lugar do botão flutuante */
+  .wa{display:none}
+  .mbar{display:flex;gap:8px;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:45;padding:6px;border-radius:999px;background:rgba(255,244,241,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 18px 40px -16px rgba(90,56,54,.45), 0 0 0 1px var(--line);transform:translateY(160%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+  .mbar.show{transform:none}
+  .mbar .btn{flex:1;justify-content:center;padding:15px 18px}
+  .mbar-wa{width:52px;height:52px;flex:none;border-radius:50%;background:#25d366;display:grid;place-items:center}
+  .mbar-wa svg{width:26px;height:26px;fill:#fff}
+  footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+  /* agenda sobe de baixo, como nos apps */
+  .agenda{align-items:flex-end;padding:0}
+  .panel{width:100%;max-height:92vh;border-radius:26px 26px 0 0;animation:sheet .45s cubic-bezier(.2,.8,.2,1)}
+  .panel::before{content:"";display:block;width:42px;height:4px;border-radius:4px;background:var(--blush-2);margin:10px auto 0}
+  .panel header{padding:14px 22px 16px}
+  .prog{padding:14px 22px 0}
+  .pbody{padding:20px 22px 22px}
+  .pfoot{position:sticky;bottom:0;background:var(--surface);padding:14px 22px calc(18px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+  .day{width:66px}
+  .top,.top.scrolled{background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 1px 0 var(--line);padding:12px 0}
+  .top .brand img{height:38px}
+  .top .wrap,.top.scrolled .wrap{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:0;padding:0;box-shadow:none}
+  .hero{min-height:auto;background:var(--paper);flex-direction:column;align-items:stretch}
+  .hero::before{display:none}
+  .hero-mobile{display:block;width:100%;aspect-ratio:1000/830;object-fit:cover;object-position:center;margin-top:62px}
+  .hero .wrap{padding-top:34px;padding-bottom:64px}
+  .hero-bg{display:none}
+  .hero-fly2{left:auto;right:70px;top:120px;width:36px}
+  .step-line{left:-14px}
+  .step-list{padding-left:4px}
+  .hero h1 em{color:var(--rose-d);text-shadow:none}
+  .hero-fly{width:60px;left:auto;right:18px;bottom:auto;top:calc(62px + 83vw - 44px)}
+  .pad{padding:76px 0}
+  .publics .head{flex-direction:column;align-items:flex-start;gap:20px}
+  .final .box{padding:64px 26px}
+  .portrait .tag{left:12px}
+  .portrait .fly{right:-10px;width:84px}
+}
+@media (max-width:820px) and (max-height:720px){
+  .nav{gap:14px;font-size:20px;padding-top:56px}
+  .nav-extra{margin-top:10px;gap:2px;font-size:13px}
+  .nav-extra img{width:28px;margin-bottom:4px}
+}
+@media (max-width:560px){
+  .wrap{width:calc(100% - 36px)}
+  .cards{grid-template-columns:1fr}
+  .card h3{margin-top:26px}
+  .creds{grid-template-columns:1fr}
+  .strip .wrap{justify-content:flex-start;font-size:12px}
+  footer .wrap{grid-template-columns:1fr}
+  .slots{grid-template-columns:repeat(2,1fr)}
+  blockquote{padding:50px 28px 40px}
+}
+@media (prefers-reduced-motion:reduce){
+  .split .w>span,.portrait .frame,.portrait .frame img{transform:none !important;clip-path:none !important;scale:1 !important}
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== header ===== -->
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#" class="brand" aria-label="Dalvany Rodrigues, Psicóloga"><img src="assets/wordmark.png" alt="Dalvany Rodrigues Psicóloga"></a>
+    <nav class="nav" id="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#publicos">Atendimento</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#duvidas">Dúvidas</a>
+      <button class="btn btn-primary" data-agendar>Agendar horário</button>
+      <div class="nav-extra">
+        <img src="assets/borboleta.png" alt="" aria-hidden="true">
+        <a href="https://wa.me/5588999405371" target="_blank" rel="noopener">(88) 99940-5371</a>
+        <a href="https://instagram.com/dalvanyrodrigues.psicologa" target="_blank" rel="noopener">@dalvanyrodrigues.psicologa</a>
+        <small>CRP 11/15650</small>
+      </div>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu"><span></span></button>
+  </div>
+</header>
+
+<!-- ===== hero ===== -->
+<div class="progress" id="progress" aria-hidden="true"></div>
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <img class="hero-mobile" src="assets/hero-mobile.webp" alt="Dalvany Rodrigues, psicóloga">
+  <img class="hero-fly bfly" data-speed="-0.25" src="assets/borboleta.png" alt="" aria-hidden="true">
+  <img class="hero-fly2 bfly" data-speed="-0.5" src="assets/borboleta.png" alt="" aria-hidden="true">
+  <div class="wrap">
+    <div class="hero-txt">
+      <h1 class="rv d1">As transformações mais bonitas <em>começam por dentro.</em></h1>
+      <p class="rv d2">Psicoterapia para crianças, adolescentes, adultos e idosos, com abordagem em Gestalt-terapia. Atendimento presencial em Tianguá, online e domiciliar.</p>
+      <div class="ctas rv d3">
+        <button class="btn btn-primary" data-agendar>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          Agendar horário
+        </button>
+        <a class="btn btn-ghost" href="#sobre">Conhecer a Dalvany</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span>CRP 11/15650</span>
+    <span>Gestalt-terapia</span>
+    <span>Pós em Neuropsicologia</span>
+    <span>Todos os públicos</span>
+  </div>
+</div>
+
+<!-- ===== sobre ===== -->
+<section class="about pad" id="sobre">
+  <div class="wrap">
+    <div class="portrait rv">
+      <div class="frame"><img data-speed="-0.06" src="assets/dalvany.webp" alt="Retrato da psicóloga Dalvany Rodrigues" loading="lazy"></div>
+      <img class="fly bfly" data-speed="-0.12" src="assets/borboleta.png" alt="" aria-hidden="true">
+      <div class="tag"><b>Presencial, online</b>e atendimento em casa</div>
+    </div>
+    <div>
+      <p class="eyebrow rv">Muito prazer</p>
+      <h2 class="rv d1">Oi, eu sou a <em>Dalvany.</em></h2>
+      <p class="rv d2">Sou psicóloga clínica e acredito que a terapia é um lugar de encontro: com o que você sente, com a sua história e com quem você pode ser. Aqui ninguém chega com o "problema certo". Você chega como está, e a gente começa daí.</p>
+      <p class="rv d2">Trabalho com a Gestalt-terapia, que olha pra pessoa por inteiro e pro que ela está vivendo agora. Sou pós-graduada em Neuropsicologia e tenho experiência também no serviço público, com crianças, adolescentes e famílias.</p>
+      <div class="creds rv d3">
+        <div><b>Psicóloga clínica</b>CRP 11/15650</div>
+        <div><b>Gestalt-terapia</b>Abordagem principal</div>
+        <div><b>Neuropsicologia</b>Pós-graduação</div>
+        <div><b>Todos os públicos</b>Da infância à maturidade</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== públicos ===== -->
+<section class="publics pad" id="publicos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow rv">Pra quem é</p>
+        <h2 class="rv d1">Cuidado em cada <em>fase da vida.</em></h2>
+      </div>
+      <p class="lead rv d2">Cada idade tem as próprias dores e o próprio jeito de falar sobre elas. O atendimento se adapta a quem chega.</p>
+    </div>
+    <div class="cards">
+      <article class="card rv">
+        <span class="num">01</span>
+        <h3>Crianças</h3>
+        <ul><li>Mudanças de comportamento</li><li>Medos e inseguranças</li><li>Dificuldades na escola</li><li>Separação e luto na família</li></ul>
+      </article>
+      <article class="card rv d1">
+        <span class="num">02</span>
+        <h3>Adolescentes</h3>
+        <ul><li>Ansiedade e pressão</li><li>Isolamento</li><li>Autoestima e identidade</li><li>Conflitos em casa</li></ul>
+      </article>
+      <article class="card rv d2">
+        <span class="num">03</span>
+        <h3>Adultos</h3>
+        <ul><li>Ansiedade e estresse</li><li>Relacionamentos</li><li>Expressar emoções</li><li>Momentos de mudança</li></ul>
+      </article>
+      <article class="card rv d3">
+        <span class="num">04</span>
+        <h3>Idosos</h3>
+        <ul><li>Solidão e perdas</li><li>Novas rotinas</li><li>Saúde emocional</li><li>Atendimento em casa</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== abordagem ===== -->
+<section class="approach pad">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow rv">Minha abordagem</p>
+      <h2 class="rv d1">Gestalt-terapia, <em>sem palavra difícil.</em></h2>
+      <p class="rv d2">A Gestalt olha pro que você está vivendo agora: o que sente, como reage e o que isso diz sobre você. Em vez de te dar conselhos prontos, eu caminho junto pra você enxergar com mais clareza e encontrar o seu próprio jeito de seguir.</p>
+      <p class="rv d2">Não existe fórmula nem prazo igual pra todo mundo. Cada processo respeita o seu tempo, e o que você conta na sessão fica entre nós, sempre.</p>
+    </div>
+    <blockquote class="rv d2">
+      <span class="q">“</span>
+      <p>Curioso paradoxo: quando me aceito como sou, então posso mudar.</p>
+      <cite>Carl Rogers</cite>
+      <img src="assets/borboleta.png" alt="" aria-hidden="true">
+    </blockquote>
+  </div>
+</section>
+
+<!-- ===== formas de atendimento ===== -->
+<section class="modes pad">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Formas de atendimento</p>
+      <h2 class="rv d1">Do jeito que <em>cabe na sua rotina.</em></h2>
+      <p class="lead rv d2">Você escolhe o formato e o horário direto pela agenda. A confirmação chega no seu WhatsApp.</p>
+    </div>
+    <div class="mode-grid">
+      <div class="mode rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+        <h3>Presencial</h3>
+        <p>No consultório em Tianguá-CE, num ambiente tranquilo e acolhedor, com hora marcada.</p>
+        <button data-agendar="presencial">Ver horários →</button>
+      </div>
+      <div class="mode rv d1">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>Online</h3>
+        <p>Por chamada de vídeo, de onde você estiver. Mesmo cuidado e mesmo sigilo do presencial.</p>
+        <button data-agendar="online">Ver horários →</button>
+      </div>
+      <div class="mode rv d2">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+        <h3>Domiciliar</h3>
+        <p>Pra quem não consegue ir até o consultório, como idosos e pessoas com mobilidade reduzida.</p>
+        <button data-agendar="domiciliar">Ver horários →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== como funciona ===== -->
+<section class="steps pad" id="como-funciona">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow rv">Como funciona</p>
+      <h2 class="rv d1">Seu primeiro passo é <em>mais simples</em> do que parece.</h2>
+      <p class="lead rv d2">Se você nunca fez terapia, é normal ficar em dúvida. A primeira sessão é pra você se sentir à vontade, não pra resolver tudo de uma vez.</p>
+      <button class="btn btn-primary rv d3" data-agendar style="margin-top:32px">Escolher meu horário</button>
+    </div>
+    <div class="step-list">
+      <span class="step-line" aria-hidden="true"><i id="stepFill"></i></span>
+      <div class="step rv"><div><h3>Escolha o horário</h3><p>Pela agenda do site você vê os horários livres e escolhe presencial, online ou domiciliar.</p></div></div>
+      <div class="step rv d1"><div><h3>Primeira conversa</h3><p>A gente conversa sobre o que te trouxe até aqui, no seu tempo e sem pressão. Você não precisa chegar sabendo o que dizer.</p></div></div>
+      <div class="step rv d2"><div><h3>Acompanhamento</h3><p>Juntos definimos a frequência das sessões. O processo respeita o seu ritmo, e você pode tirar dúvidas a qualquer momento.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== dúvidas ===== -->
+<section class="faq pad" id="duvidas">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow rv">Dúvidas</p>
+      <h2 class="rv d1">Perguntas <em>frequentes.</em></h2>
+      <p class="lead rv d2">Não achou o que procurava? Me chama no WhatsApp que eu te respondo.</p>
+    </div>
+    <div class="rv d1">
+      <details open><summary>Preciso estar em crise pra fazer terapia?</summary><div class="ans"><p>Não. Muita gente procura a terapia no limite, mas ela também é um espaço pra se conhecer melhor, entender suas emoções e cuidar de você antes de a coisa apertar.</p></div></details>
+      <details><summary>Quanto tempo dura cada sessão?</summary><div class="ans"><p>Cada sessão dura em média 50 minutos. A frequência mais comum é semanal, mas isso é combinado com você de acordo com a sua necessidade.</p></div></details>
+      <details><summary>Terapia online funciona?</summary><div class="ans"><p>Funciona. A sessão online segue os mesmos cuidados éticos e o mesmo sigilo do atendimento presencial. Você só precisa de um lugar reservado e de uma boa conexão.</p></div></details>
+      <details><summary>Como funciona a terapia com crianças?</summary><div class="ans"><p>Com as crianças, o brincar, o desenho e as histórias ajudam a entender o que elas ainda não conseguem dizer em palavras. Os responsáveis participam de conversas de orientação ao longo do processo.</p></div></details>
+      <details><summary>Atende por convênio?</summary><div class="ans"><p>Me chama no WhatsApp que eu te passo as informações sobre valores e formas de pagamento.</p></div></details>
+      <details><summary>O que eu falo na sessão fica em sigilo?</summary><div class="ans"><p>Sempre. O sigilo é um dever ético do psicólogo, previsto no Código de Ética Profissional. O que você conta fica entre nós.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== cta final ===== -->
+<section class="final">
+  <div class="wrap">
+    <div class="box" id="finalBox">
+      <img class="fly bfly" src="assets/borboleta.png" alt="" aria-hidden="true">
+      <p class="eyebrow">Agenda aberta</p>
+      <h2>Cuidar de você pode <em>começar hoje.</em></h2>
+      <p>Escolha o melhor dia e horário. Leva menos de um minuto.</p>
+      <button class="btn btn-primary" data-agendar>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        Agendar meu horário
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== footer ===== -->
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="assets/wordmark-claro.png" alt="Dalvany Rodrigues Psicóloga">
+      <p style="max-width:340px;color:rgba(246,220,215,.75)">Psicoterapia para crianças, adolescentes, adultos e idosos. Presencial em Tianguá-CE, online e domiciliar.</p>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="https://wa.me/5588999405371" target="_blank" rel="noopener">(88) 99940-5371</a></li>
+        <li><a href="mailto:dalvanyrl@hotmail.com">dalvanyrl@hotmail.com</a></li>
+        <li><a href="https://instagram.com/dalvanyrodrigues.psicologa" target="_blank" rel="noopener">@dalvanyrodrigues.psicologa</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Atendimento</h4>
+      <ul>
+        <li>Tianguá-CE</li>
+        <li>Online para todo o Brasil</li>
+        <li>Domiciliar com agendamento</li>
+        <li><a href="#" data-agendar>Agendar horário →</a></li>
+      </ul>
+    </div>
+    <div class="bottom">
+      <span>Dalvany Romão Rodrigues · Psicóloga · CRP 11/15650</span>
+      <span>Site por Anderson Designer</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/5588999405371?text=Ol%C3%A1%2C%20Dalvany!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<!-- ===== barra fixa do celular ===== -->
+<div class="mbar" id="mbar">
+  <button class="btn btn-primary" data-agendar>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+    Agendar horário
+  </button>
+  <a class="mbar-wa" href="https://wa.me/5588999405371?text=Ol%C3%A1%2C%20Dalvany!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+</div>
+
+<!-- ===== agenda ===== -->
+<div class="agenda" id="agenda" role="dialog" aria-modal="true" aria-labelledby="agTitle">
+  <div class="shade" data-close></div>
+  <div class="panel">
+    <header>
+      <img src="assets/borboleta.png" alt="">
+      <div><h3 id="agTitle">Agendar horário</h3><small>Dalvany Rodrigues · Psicóloga</small></div>
+      <button class="x" data-close aria-label="Fechar">×</button>
+    </header>
+    <div class="prog" id="prog"><i></i><i></i><i></i><i></i></div>
+    <div class="pbody" id="pbody"></div>
+    <div class="pfoot" id="pfoot">
+      <button class="back" id="back">← Voltar</button>
+      <button class="btn btn-primary" id="next">Continuar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* header + menu */
+const hdr = document.getElementById('top');
+addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 30), {passive:true});
+const nav = document.getElementById('nav'), menuBtn = document.getElementById('menuBtn');
+function menu(abre){
+  nav.classList.toggle('open', abre); menuBtn.classList.toggle('x', abre);
+  menuBtn.setAttribute('aria-label', abre ? 'Fechar menu' : 'Abrir menu');
+  document.body.style.overflow = abre ? 'hidden' : '';
+}
+menuBtn.addEventListener('click', () => menu(!nav.classList.contains('open')));
+nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu(false)));
+/* pílula do menu: aparece no item com o mouse e desliza pro próximo */
+const pill = document.createElement('span'); pill.className = 'nav-pill'; pill.setAttribute('aria-hidden', 'true'); nav.prepend(pill);
+nav.querySelectorAll('a:not(.btn)').forEach(a => a.addEventListener('mouseenter', () => {
+  const novo = !pill.classList.contains('on');
+  if (novo) pill.classList.add('jump');
+  pill.style.left = a.offsetLeft + 'px'; pill.style.width = a.offsetWidth + 'px';
+  if (novo){ void pill.offsetWidth; pill.classList.remove('jump'); }
+  pill.classList.add('on');
+}));
+nav.addEventListener('mouseleave', () => pill.classList.remove('on'));
+nav.querySelector('.btn').addEventListener('mouseenter', () => pill.classList.remove('on'));
+
+/* títulos palavra por palavra */
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function splitWords(el){
+  let i = 0;
+  const walk = node => {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3){
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(t => {
+          if (!t) return;
+          if (/^\s+$/.test(t)){ frag.appendChild(document.createTextNode(' ')); return; }
+          const w = document.createElement('span'); w.className = 'w';
+          const inner = document.createElement('span'); inner.textContent = t;
+          inner.style.transitionDelay = (0.12 + i++ * 0.07) + 's';
+          w.appendChild(inner); frag.appendChild(w);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1) walk(n);
+    });
+  };
+  walk(el); el.classList.add('split');
+}
+if (!reduce) document.querySelectorAll('.hero h1, section h2').forEach(h => { h.classList.add('rv'); splitWords(h); });
+document.querySelectorAll('.portrait').forEach(p => p.classList.add('rv'));
+
+/* borboletas pelo site: pousadas, flutuando + parallax */
+const DECOR = {
+  '.about':    [{b:1, right:'4%', top:'34%', w:44, s:-0.1, r:-14}, {b:1, left:'2%', top:'62%', w:30, s:-0.12, r:22, o:.75}],
+  '.publics':  [{b:1, left:'3%', top:'40%', w:38, s:-0.1, r:16}, {b:1, right:'3%', top:'22%', w:46, s:-0.08, r:-12}],
+  '.approach': [{b:1, left:'3%', top:'30%', w:34, s:-0.1, r:-20, o:.85}, {b:1, right:'3%', top:'64%', w:40, s:-0.08, r:10}],
+  '.modes':    [{b:1, right:'7%', top:'32%', w:50, s:-0.1, r:-8}, {b:1, left:'5%', top:'55%', w:28, s:-0.12, r:28, o:.7}],
+  '.steps':    [{b:1, left:'2%', top:'60%', w:42, s:-0.1, r:12}, {b:1, right:'3%', top:'34%', w:30, s:-0.12, r:-24, o:.8}],
+  '.faq':      [{b:1, right:'4%', top:'36%', w:46, s:-0.1, r:-12}, {b:1, left:'3%', top:'64%', w:30, s:-0.12, r:20, o:.75}],
+  '.final .box': [{b:1, left:'6%', top:'30%', w:40, s:-0.06, r:-18}, {b:1, right:'8%', top:'58%', w:52, s:-0.08, r:14}],
+  'footer':    [{b:1, right:'6%', top:'42%', w:34, s:-0.04, r:-10, o:.55}]
+};
+const decorIO = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('play', e.isIntersecting)), {rootMargin:'100px'});
+Object.entries(DECOR).forEach(([sel, list]) => {
+  const host = document.querySelector(sel); if (!host) return;
+  const box = document.createElement('div'); box.className = 'decor'; box.setAttribute('aria-hidden', 'true');
+  list.forEach((c, i) => {
+    if (c.f && reduce) return;
+    const im = new Image(); im.src = 'assets/borboleta.png'; im.alt = '';
+    im.style.width = c.w + 'px';
+    ['left','right','top','bottom'].forEach(k => { if (c[k]) im.style[k] = c[k]; });
+    im.dataset.side = c.left ? 'l' : 'r';
+    if (c.o) im.style.opacity = c.o;
+    if (c.desk) im.classList.add('desk');
+    if (c.b){
+      im.classList.add('bfly');
+      im.style.rotate = (c.r || 0) + 'deg';
+      im.style.animationDuration = `${6 + (i * 1.7) % 4}s, ${1.3 + (i * .37) % .9}s`;
+      im.style.animationDelay = `${-i * 1.3}s, ${-i * .4}s`;
+      im.dataset.speed = c.s;
+    } else {
+      im.classList.add('flyer'); if (c.f === 'l') im.classList.add('l');
+      im.style.animationDuration = `${c.d}s, ${0.55 + (i % 3) * .12}s`;
+      im.style.animationDelay = `${c.dl}s, 0s`;
+    }
+    box.appendChild(im);
+  });
+  host.prepend(box); decorIO.observe(box);
+});
+
+/* borboletas nunca em cima ou embaixo das letras:
+   1) nas seções, ficam só na margem lateral, fora da área do conteúdo
+   2) checagem final: se alguma ainda encostar em texto, card ou botão, some */
+const FLIES = '.decor img, .hero-fly, .hero-fly2, .portrait .fly';
+const TEXTO = 'h1, h2, h3, h4, p, li, summary, cite, .btn, .eyebrow, .card, .mode, details, blockquote, .creds div, .tag, .step, .strip, .brand, footer a';
+function arrumaBorboletas(){
+  document.querySelectorAll(FLIES).forEach(im => im.style.display = '');
+  document.querySelectorAll('.decor').forEach(box => {
+    const host = box.parentElement, wrap = host.querySelector(':scope > .wrap');
+    if (!wrap) return;
+    const hr = host.getBoundingClientRect(), wr = wrap.getBoundingClientRect();
+    box.querySelectorAll('img').forEach(im => {
+      const w = im.offsetWidth, l = im.dataset.side === 'l';
+      const margem = l ? wr.left - hr.left : hr.right - wr.right;
+      if (margem < w + 16){ im.style.display = 'none'; return; }
+      const x = Math.max(6, (margem - w) / 2) + 'px';
+      im.style.left = l ? x : ''; im.style.right = l ? '' : x;
+    });
+  });
+  const y0 = scrollY;
+  const caixas = [...document.querySelectorAll(TEXTO)].filter(e => e.offsetParent).map(e => {
+    const r = e.getBoundingClientRect(); return {l:r.left, r:r.right, t:r.top + y0, b:r.bottom + y0};
+  });
+  document.querySelectorAll(FLIES).forEach(im => {
+    if (im.style.display === 'none' || !im.offsetParent) return;
+    const tr = im.style.translate; im.style.translate = '0 0';
+    const r = im.getBoundingClientRect(); im.style.translate = tr;
+    const folga = 14, mov = 70; /* margem extra + o quanto ela anda na rolagem/flutuação */
+    const a = {l:r.left - folga, r:r.right + folga, t:r.top + y0 - mov, b:r.bottom + y0 + mov};
+    if (caixas.some(c => a.l < c.r && a.r > c.l && a.t < c.b && a.b > c.t)) im.style.display = 'none';
+  });
+}
+let tArruma;
+const agendaArruma = () => { clearTimeout(tArruma); tArruma = setTimeout(arrumaBorboletas, 150); };
+addEventListener('resize', agendaArruma);
+addEventListener('load', arrumaBorboletas);
+document.fonts && document.fonts.ready.then(arrumaBorboletas);
+void document.body.offsetHeight; /* garante o estado inicial antes da animação */
+
+/* reveal */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { requestAnimationFrame(() => requestAnimationFrame(() => e.target.classList.add('in'))); io.unobserve(e.target); } }), {threshold:.15});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+/* faixa correndo */
+const strip = document.querySelector('.strip');
+if (!reduce){ const sw = strip.querySelector('.wrap'); sw.innerHTML += sw.innerHTML; strip.classList.add('marquee'); }
+
+/* efeitos ligados à rolagem */
+const progress = document.getElementById('progress');
+const heroBg = document.querySelector('.hero-bg'), heroTxt = document.querySelector('.hero-txt'), heroMob = document.querySelector('.hero-mobile');
+const par = [...document.querySelectorAll('[data-speed]')];
+const steps = [...document.querySelectorAll('.step')], stepList = document.querySelector('.step-list'), stepFill = document.getElementById('stepFill');
+const finalBox = document.getElementById('finalBox');
+const mobile = matchMedia('(max-width:820px)');
+let lastY = scrollY, ticking = false;
+function onScroll(){
+  const y = scrollY, vh = innerHeight, max = document.documentElement.scrollHeight - vh;
+  progress.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
+  const busy = nav.classList.contains('open') || document.getElementById('agenda').classList.contains('open');
+  if (!busy) hdr.classList.toggle('hide', y > lastY + 2 && y > 700);
+  if (y < lastY - 2 || y < 700) hdr.classList.remove('hide');
+  lastY = y;
+  const heroFim = document.querySelector('.hero').offsetHeight;
+  document.getElementById('mbar').classList.toggle('show', y > heroFim - 120 && !busy);
+  if (reduce){ ticking = false; return; }
+  if (y < vh * 1.3){
+    if (heroBg) heroBg.style.translate = `0 ${y * 0.35}px`;
+    if (heroMob && mobile.matches) heroMob.style.translate = `0 ${y * 0.18}px`;
+    const k = Math.min(y / (vh * 0.7), 1);
+    heroTxt.style.transform = mobile.matches ? '' : `translateY(${y * -0.12}px)`;
+    heroTxt.style.opacity = mobile.matches ? '' : 1 - k * 0.9;
+  }
+  par.forEach(el => {
+    const r = el.getBoundingClientRect(); if (r.bottom < -300 || r.top > vh + 300) return;
+    const c = r.top + r.height / 2 - vh / 2;
+    el.style.translate = `0 ${c * parseFloat(el.dataset.speed)}px`;
+  });
+  const sr = stepList.getBoundingClientRect();
+  const sp = Math.min(Math.max((vh * 0.62 - sr.top) / sr.height, 0), 1);
+  stepFill.style.transform = `scaleY(${sp})`;
+  steps.forEach(st => st.classList.toggle('active', st.getBoundingClientRect().top < vh * 0.62));
+  const fr = finalBox.getBoundingClientRect();
+  const fp = Math.min(Math.max((vh - fr.top) / (vh * 0.7), 0), 1);
+  finalBox.style.transform = `scale(${0.88 + fp * 0.12})`;
+  finalBox.style.borderRadius = `${80 - fp * 44}px`;
+  ticking = false;
+}
+addEventListener('scroll', () => { if (!ticking){ requestAnimationFrame(onScroll); ticking = true; } }, {passive:true});
+addEventListener('resize', onScroll);
+onScroll();
+
+/* cards inclinam com o mouse + botões magnéticos */
+const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+if (fine && !reduce){
+  document.querySelectorAll('.card').forEach(c => {
+    c.addEventListener('mousemove', e => {
+      if (!c.classList.contains('in')) return;
+      const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      c.classList.add('tilt');
+      c.style.transform = `perspective(800px) rotateY(${x * 10}deg) rotateX(${y * -10}deg) translateY(-6px)`;
+    });
+    c.addEventListener('mouseleave', () => { c.style.transform = ''; setTimeout(() => c.classList.remove('tilt'), 150); });
+  });
+  document.querySelectorAll('.btn-primary').forEach(b => {
+    b.addEventListener('mousemove', e => {
+      const r = b.getBoundingClientRect();
+      b.style.translate = `${(e.clientX - r.left - r.width / 2) * .18}px ${(e.clientY - r.top - r.height / 2) * .3}px`;
+    });
+    b.addEventListener('mouseleave', () => { b.style.translate = ''; });
+  });
+}
+
+/* dúvidas abrem e fecham suave */
+document.querySelectorAll('details').forEach(d => {
+  const sum = d.querySelector('summary'), ans = d.querySelector('.ans');
+  sum.addEventListener('click', e => {
+    if (reduce || !ans) return;
+    e.preventDefault();
+    if (d.open){
+      const a = ans.animate([{height: ans.offsetHeight + 'px', opacity:1}, {height:'0px', opacity:0}], {duration:350, easing:'cubic-bezier(.4,0,.2,1)'});
+      a.onfinish = () => d.open = false;
+    } else {
+      d.open = true;
+      ans.animate([{height:'0px', opacity:0}, {height: ans.offsetHeight + 'px', opacity:1}], {duration:450, easing:'cubic-bezier(.2,.7,.2,1)'});
+    }
+  });
+});
+
+/* ===== agenda ===== */
+const WHATS = '5588999405371';
+const TIPOS = {
+  presencial: { nome:'Presencial', desc:'Consultório em Tianguá-CE', dias:[4], horas:['14:00','15:00','16:00','17:00'],
+    ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>' },
+  online: { nome:'Online', desc:'Chamada de vídeo, de onde você estiver', dias:[1,2,3], horas:['08:00','09:00','10:00','18:00','19:00','20:00'],
+    ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M8 21h8M12 17v4"/></svg>' },
+  domiciliar: { nome:'Domiciliar', desc:'Atendimento na sua casa', dias:[5], horas:['08:00','10:00','14:00'],
+    ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>' }
+};
+const SEM = ['dom','seg','ter','qua','qui','sex','sáb'];
+const MES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const SEM_LONGO = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+
+const ag = document.getElementById('agenda'), body = document.getElementById('pbody'),
+      next = document.getElementById('next'), back = document.getElementById('back'),
+      prog = document.getElementById('prog').children, foot = document.getElementById('pfoot');
+let st;
+
+function reset(tipo){ st = { passo: tipo ? 1 : 0, tipo: tipo || null, data:null, hora:null, nome:'', whats:'', primeira:null, ok:false }; }
+function abrir(tipo){ reset(tipo); render(); ag.classList.add('open'); document.body.style.overflow='hidden'; }
+function fechar(){ ag.classList.remove('open'); document.body.style.overflow=''; }
+
+document.querySelectorAll('[data-agendar]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); menu(false); abrir(b.dataset.agendar || null); }));
+ag.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', fechar));
+addEventListener('keydown', e => { if (e.key === 'Escape' && ag.classList.contains('open')) fechar(); });
+
+/* dias disponíveis nas próximas 3 semanas */
+function diasLivres(){
+  const out = [], d = new Date(); d.setHours(0,0,0,0);
+  for (let i = 1; i <= 24; i++){
+    const x = new Date(d); x.setDate(d.getDate() + i);
+    if (TIPOS[st.tipo].dias.includes(x.getDay())) out.push(x);
+  }
+  return out;
+}
+/* alguns horários já ocupados, sempre os mesmos pra mesma data */
+function ocupado(data, hora){
+  const s = data.toISOString().slice(0,10) + hora + st.tipo;
+  let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return h % 3 === 0;
+}
+const fmtData = d => `${SEM_LONGO[d.getDay()]}, ${String(d.getDate()).padStart(2,'0')}/${String(d.getMonth()+1).padStart(2,'0')}`;
+const fone = v => { v = v.replace(/\D/g,'').slice(0,11); if (v.length > 6) return `(${v.slice(0,2)}) ${v.slice(2,7)}-${v.slice(7)}`; if (v.length > 2) return `(${v.slice(0,2)}) ${v.slice(2)}`; return v; };
+
+function render(){
+  [...prog].forEach((p,i) => p.classList.toggle('on', i <= st.passo));
+  back.hidden = st.passo === 0 || st.passo === 4;
+  foot.style.display = '';
+  next.textContent = 'Continuar';
+
+  if (st.passo === 0){
+    body.innerHTML = `<h4>Como você prefere ser atendido?</h4><div class="opts">` +
+      Object.entries(TIPOS).map(([k,t]) => `<button class="opt" data-t="${k}"><span class="ic">${t.ic}</span><span><b>${t.nome}</b><span>${t.desc}</span></span></button>`).join('') + `</div>`;
+    body.querySelectorAll('.opt').forEach(o => o.onclick = () => { st.tipo = o.dataset.t; st.data = st.hora = null; st.passo = 1; render(); });
+    next.disabled = true; next.style.visibility = 'hidden'; foot.style.display = 'none';
+    return;
+  }
+  next.style.visibility = '';
+
+  if (st.passo === 1){
+    const dias = diasLivres();
+    if (!st.data) st.data = dias[0];
+    body.innerHTML = `<h4>Escolha o dia e o horário <small style="font-family:var(--sans);font-size:14px;color:var(--muted)">· ${TIPOS[st.tipo].nome}</small></h4>
+      <div class="days">${dias.map((d,i) => `<button class="day ${+d === +st.data ? 'sel' : ''}" data-i="${i}"><small>${SEM[d.getDay()]}</small><b>${d.getDate()}</b><em>${MES[d.getMonth()]}</em></button>`).join('')}</div>
+      <div class="slots">${TIPOS[st.tipo].horas.map(h => `<button class="slot ${st.hora === h ? 'sel' : ''}" ${ocupado(st.data,h) ? 'disabled' : ''} data-h="${h}">${h}</button>`).join('')}</div>
+      <p class="hint">Sessões de aproximadamente 50 minutos.</p>`;
+    body.querySelectorAll('.day').forEach(b => b.onclick = () => { st.data = dias[b.dataset.i]; st.hora = null; render(); });
+    body.querySelectorAll('.slot').forEach(b => b.onclick = () => { st.hora = b.dataset.h; render(); });
+    next.disabled = !st.hora;
+    return;
+  }
+
+  if (st.passo === 2){
+    body.innerHTML = `<h4>Seus dados</h4>
+      <div class="field"><label for="fNome">Nome completo</label><input id="fNome" autocomplete="name" value="${st.nome}"></div>
+      <div class="field"><label for="fWhats">WhatsApp</label><input id="fWhats" inputmode="tel" autocomplete="tel" placeholder="(88) 90000-0000" value="${st.whats}"></div>
+      <div class="field"><label>É sua primeira sessão comigo?</label>
+        <div class="toggle"><button data-p="Sim" class="${st.primeira==='Sim'?'sel':''}">Sim</button><button data-p="Não" class="${st.primeira==='Não'?'sel':''}">Não</button></div></div>
+      <label class="check"><input type="checkbox" id="fOk" ${st.ok?'checked':''}> Autorizo o uso desses dados apenas para o agendamento e o contato sobre a sessão.</label>`;
+    const nome = body.querySelector('#fNome'), wh = body.querySelector('#fWhats'), ok = body.querySelector('#fOk');
+    const valida = () => { next.disabled = !(st.nome.trim().length > 2 && st.whats.replace(/\D/g,'').length >= 10 && st.primeira && st.ok); };
+    nome.oninput = () => { st.nome = nome.value; valida(); };
+    wh.oninput = () => { wh.value = fone(wh.value); st.whats = wh.value; valida(); };
+    ok.onchange = () => { st.ok = ok.checked; valida(); };
+    body.querySelectorAll('.toggle button').forEach(b => b.onclick = () => { st.primeira = b.dataset.p; body.querySelectorAll('.toggle button').forEach(x => x.classList.toggle('sel', x === b)); valida(); });
+    valida();
+    return;
+  }
+
+  if (st.passo === 3){
+    body.innerHTML = `<h4>Confira seu agendamento</h4>
+      <div class="summary">
+        <div><span>Atendimento</span><b>${TIPOS[st.tipo].nome}</b></div>
+        <div><span>Data</span><b>${fmtData(st.data)}</b></div>
+        <div><span>Horário</span><b>${st.hora}</b></div>
+        <div><span>Nome</span><b>${st.nome.trim()}</b></div>
+        <div><span>WhatsApp</span><b>${st.whats}</b></div>
+        <div><span>Primeira sessão</span><b>${st.primeira}</b></div>
+      </div>
+      <p class="hint" style="margin-top:0">Ao confirmar, o WhatsApp abre com a mensagem pronta pra Dalvany confirmar seu horário.</p>`;
+    next.textContent = 'Confirmar agendamento';
+    next.disabled = false;
+    return;
+  }
+
+  if (st.passo === 4){
+    body.innerHTML = `<div class="done"><img src="assets/borboleta.png" alt=""><h4>Pedido enviado!</h4>
+      <p>Seu horário de <b>${fmtData(st.data)}, às ${st.hora}</b> foi reservado. A Dalvany confirma com você pelo WhatsApp.</p></div>`;
+    back.hidden = true;
+    next.textContent = 'Fechar';
+    next.disabled = false;
+  }
+}
+
+next.addEventListener('click', () => {
+  if (st.passo === 3){
+    const msg = `Olá, Dalvany! Quero agendar uma sessão pelo site.\n\n` +
+      `• Atendimento: ${TIPOS[st.tipo].nome}\n• Data: ${fmtData(st.data)}\n• Horário: ${st.hora}\n` +
+      `• Nome: ${st.nome.trim()}\n• WhatsApp: ${st.whats}\n• Primeira sessão: ${st.primeira}`;
+    window.open(`https://wa.me/${WHATS}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    st.passo = 4; render(); return;
+  }
+  if (st.passo === 4){ fechar(); return; }
+  st.passo++; render();
+});
+back.addEventListener('click', () => { if (st.passo > 0){ st.passo--; render(); } });
+</script>
+</body>
+</html>
